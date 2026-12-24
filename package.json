@@ -1,0 +1,13 @@
+{
+  "name": "bugback",
+  "version": "0.1.0",
+  "description": "Put old bugs back into a TypeScript repo and measure which agent instructions find them",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "bin": { "bugback": "bin/bugback.mjs" },
+  "files": ["bin", "src", "README.md", "LICENSE"],
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node --test --test-concurrency=4 test/*.test.mjs" },
+  "devDependencies": { "@types/jest": "^30.0.0", "jest": "^30.0.0", "ts-jest": "^29.4.0", "typescript": "^6.0.0" }
+}
